@@ -1,0 +1,8 @@
+Part_ID,Part_Name,Equipment_Area,ABC_Category,Min_Stock,Reorder_Level,Lead_Time_Days,Notes
+SP-001,Dry Vacuum Pump Rebuild Kit,PECVD Chamber,A,2,1,30,Critical high-value OEM spare
+SP-002,Servo Motor 750W,Screen Printer,A,2,1,21,Keep calibrated spare ready
+SP-003,Viton Chamber Door O-Ring,PECVD Chamber,B,6,3,10,Inspect every PM cycle
+SP-004,24V DC Pneumatic Solenoid Valve,Wafer Loader,B,10,4,7,Standard 5/2-way valve
+SP-005,Deep Groove Ball Bearing 6204-2Z,Conveyor Drive,B,12,6,5,High-usage rotating spare
+SP-006,Silicone Vacuum Suction Cup 20mm,Wafer Gripper,C,50,20,3,Consumable non-marking cup
+SP-007,PU Pneumatic Tubing 6mm (Roll),General Line,C,5,2,2,Standard air line consumable
